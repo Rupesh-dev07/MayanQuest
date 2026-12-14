@@ -1,0 +1,13 @@
+# dependencies
+node_modules/
+
+# build output (vite build -> S0005) and caches
+S0005/
+dist/
+.vite/
+
+# logs & OS cruft
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
