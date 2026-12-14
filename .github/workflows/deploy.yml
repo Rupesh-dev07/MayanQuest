@@ -1,0 +1,70 @@
+name: Deploy to GitHub Pages
+
+# Builds the Vite game and publishes it to GitHub Pages.
+# Pages serves a project repo at https://rupesh-dev07.github.io/MayanQuest/,
+# so the build is given base "/MayanQuest/" (overriding vite.config's
+# "/S0005/") and VITE_ASSET_BASE "/MayanQuest" so every public/ asset and the
+# bundled entry resolve under that subpath. vite.config is left untouched, so
+# your existing `npm run build` for S0005/ImageKit hosting is unaffected.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch: {}
+
+# Permissions the deploy-pages action needs
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# One deploy at a time; don't cancel an in-progress one
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      # Must match the repository name (the Pages subpath).
+      PAGES_BASE: /MayanQuest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build
+        env:
+          # runtime asset base for assetUrl() and index.html's %VITE_ASSET_BASE%
+          VITE_ASSET_BASE: ${{ env.PAGES_BASE }}
+        # --base overrides vite.config's "/S0005/" for Pages
+        run: npx vite build --base="${{ env.PAGES_BASE }}/"
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          # vite.config build.outDir is "S0005"
+          path: S0005
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
