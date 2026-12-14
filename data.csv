@@ -1,0 +1,196 @@
+" Sr. No ","Issue Description ","Screenshot","Developer","Developer's Status ","QA's Status","QA's Remarks ","Developer's Remarks ","","","","","","","","","","","","","","","","","","","","",""
+"1","Bug Title: Total Bet amount control is overflowing outside its designated container
+Steps to Reproduce:
+1. Open the game.
+2. Open System Settings.
+3. Navigate to the Total Bet section.
+4. Observe the Total Bet amount control.
+Actual Result:
+The Total Bet amount/control is overflowing/overlapping the boundary of the designated popup/container, causing a UI alignment issue.","https://prnt.sc/qo8gjjhqsXOR","Frontend","Closed","Closed",".","","","","","","","","","","","","","","","","","","","","","",""
+"2","Bug Title: Sound FX toggle is not properly aligned with the Sound FX option
+Steps to Reproduce:
+1. Open the game.
+2. Open System Settings.
+3. Locate the Sound FX option.
+4. Observe the Sound FX toggle/button.
+Actual Result:
+The Sound FX toggle is not properly aligned with its corresponding Sound FX section, resulting in an inconsistent UI layout.","https://prnt.sc/Rfv2Vu6bFZ70","Frontend","Closed","Closed",".","","","","","","","","","","","","","","","","","","","","","",""
+"3","Bug Title: Buy Free Spins popup is not available in the provided design
+Steps to Reproduce:
+1. Open the game.
+2. Navigate to the Buy Free Spins option.
+3. Observe the Buy Free Spins popup.
+Actual Result:
+A Buy Free Spins popup is displayed in the game, but this popup design is not present in the provided design/reference.","https://prnt.sc/IuUYlN_V2Wsq","Frontend","Closed","Closed","","","","","","","","","","","","","","","","","","","","","","",""
+"4","Bug Title: Spin Button and Surrounding Controls Become Misaligned During Spin Animation
+Actual Result:
+When the user clicks the Spin button, the Spin button and surrounding controls become misaligned during the spinning animation.","https://prnt.sc/bkwut1-J56KT","Frontend","Closed","Closed","https://www.awesomescreenshot.com/video/58915588?key=bd47ca52ad1974c47f459dfce62e86f7","","","","","","","","","","","","","","","","","","","","","",""
+"5","Bug Title: Close Button Size Is Too Small(bet Multiplier 20x)
+Steps to Reproduce:
+1.Launch the game.
+2.Open the Bet Multiplier popup.
+3.Observe the Close (X) button at the top-right corner of the popup.
+4.Compare the button size with the provided UI/design reference.
+Actual Result:
+The Close (X) button appears smaller than the expected design size.(bet multiper 20x)","https://prnt.sc/omWoF8HNVm2p","Frontend","Closed","Closed","..","","","","","","","","","","","","","","","","","","","","","",""
+"6","Bug Title: Autospins Slider Handle Is Misaligned with the Start with autoplay(1)
+(button)
+Steps to Reproduce:
+1. Open the game.
+2.open the autoplay setting 
+3.Observe the number of Autospins  and start autplay button 
+Actual Result:
+Slider handle appears misaligned with the slider track/design.","https://prnt.sc/HBuiD4tVJjg1","Frontend","Closed","Closed","","","","","","","","","","","","","","","","","","","","","","",""
+"7","Bug Title: Autoplay setting font size decres  
+Steps to Reproduce:
+1. Open the game.
+2.open the autoplay setting
+Actual Result:
+Autplay setting font size is to big ! ","https://prnt.sc/boGK_hFVM_Fk","Frontend","Closed","Closed","","","","","","","","","","","","","","","","","","","","","","",""
+"8","Bug Title: Game History Button/Option Is Missing
+Steps to Reproduce:
+1. Open the game.
+2.open the autoplay setting
+Actual Result:
+There is no Game History button or accessible option available in the game.","https://prnt.sc/E_91a0NWE9Dt","Frontend","Discuss","New","","","","","","","","","","","","","","","","","","","","","","",""
+"9","Bug Title: Current Page Number Is Not Highlighted
+Steps to Reproduce:
+1. Open the relevant page/screen.
+2. Navigate to the page containing page numbers.
+3. Observe the page number indicator.
+4. Compare it with the provided design.
+Actual Result:
+The currently selected page number is not highlighted as shown in the design.","https://prnt.sc/ooWV90wKr1VI","Frontend","Closed","Closed","","","","","","","","","","","","","","","","","","","","","","",""
+"10","Bug Title: game Home Page black masking is not added 
+Steps to Reproduce:
+1. Open the game home page/screen.
+2. footer side black masking is not show .
+3. Observe the game screen .
+4. Compare it with the provided design.
+Actual Result:
+footer side Masking is not display as shown in the  Reference design.","https://prnt.sc/puvayghqtPQ2","Frontend","Closed","Closed","Discussion closed.","","","","","","","","","","","","","","","","","","","","","",""
+"11","Bug Title: Game Screen Does Not Change After Free Spins Are Triggered
+Steps to Reproduce:
+Launch the game.
+Place a valid bet.
+Trigger the Free Spin feature.
+Observe the game screen after Free Spins are awarded.
+Actual Result:
+After Free Spins are triggered, the game screen does not change and the regular game screen remains displayed.","","Frontend","Closed","Closed","","","","","","","","","","","","","","","","","","","","","","",""
+"12","Bug Title: Free Spin Result Screen Does Not Match the Provided Design
+Steps to Reproduce:
+1.Launch the game.
+2.Trigger the Free Spin feature.
+3.Complete the Free Spins.
+4.Observe the result/congratulations screen.
+5.Compare the screen with the provided design.
+Actual Result:
+The Free Spin result/congratulations screen does not match the provided design in terms of layout and visual elements.","","Frontend","Closed","Closed","","","","","","","","","","","","","","","","","","","","","","",""
+"13","Bug Title
+Next Page Button Remains Enabled on Page 7 and Navigates Back to Page 1
+Steps to Reproduce:
+1.Launch the game.
+2.open game rules page 
+3..Observe the page button 
+Actual Result: After reaching Page 7, the Next Page button is still clickable, and clicking it redirects the user back to Page 1.","","Frontend","Closed","Closed","","","","","","","","","","","","","","","","","","","","","","",""
+"14","Bug Title: Incorrect Payout Amount for Winning Combination
+Steps to Reproduce:
+1.Launch the game.
+2. Run spin into applay bet $5 to
+Actual result: The payout amount for a winning combination is being calculated/displayed differently than the expected payout.","https://prnt.sc/pK44df7hza8U","Frontend","Closed","Closed","","","","","","","","","","","","","","","","","","","","","","",""
+"15","add an ""Autoplay"" tooltip/popup  when the user hovers over or clicks the Autoplay button.","","Frontend","Closed","Closed","","","","","","","","","","","","","","","","","","","","","","",""
+"16","add a tooltip/popup  for the Speed button.","","Frontend","Closed","Closed","","","","","","","","","","","","","","","","","","","","","","",""
+"17","add a tooltip/popup  for spin button ","","Frontend","Closed","Closed","","","","","","","","","","","","","","","","","","","","","","",""
+"18","add a tooltip/popup for total bet amount & round per bet ","https://prnt.sc/X3tN6QjrDM5_","Frontend","Closed","Closed","","","","","","","","","","","","","","","","","","","","","","",""
+"19","Bug Title: Game Pays and Winning Balance Information Is Missing
+Actual Result:
+The “GAME PAYS” and “Winning Balance” information is not displayed on the game screen.","https://prnt.sc/O8kqhb44q4ht","Frontend","Closed","Closed","","","","","","","","","","","","","","","","","","","","","","",""
+"20","Bug Title:System Settings and Game Rules Popups Are Not Visible on Mobile
+Steps to Reproduce:
+1. Open the game on a mobile device.
+3. Observe the System Settings popup not display .
+5. Observe the Game Rules popup not display .
+Actual Result:  
+The System Settings and Game Rules popups are not visible properly on the mobile screen.","","Frontend","Discuss","New","","Iframe Issue","","","","","","","","","","","","","","","","","","","","",""
+"21","Bug Title: Symbols Appear Pixelated When Highlighted
+Actual Result:
+When a symbol is highlighted during a winning combination, the symbol appears pixelated and loses visual quality.","https://prnt.sc/hJVNPO2SxbO7","Frontend","Closed","Closed","Discussion closed.","","","","","","","","","","","","","","","","","","","","","",""
+"22","Insufficient Funds Popup Is Not Displayed","https://prnt.sc/8GhH3raVbm0z
+https://prnt.sc/OaxIr3QCHhxQ","Frontend","Closed","Closed","","","","","","","","","","","","","","","","","","","","","","",""
+"23","Bug Title: Winning Symbols Are Highlighted Only Once time 
+Actual Result:
+After a win occurs, the winning symbols are highlighted only once time .","","Frontend","Closed","Closed","Highlighted only three times","","","","","","","","","","","","","","","","","","","","","",""
+"24","Bug Title: Fantasy Creature Symbol Functionality Is Not Defined
+Actual Result:
+The Fantasy Creature symbol appears on the game reels, but its purpose and functionality are not explained in the Game Rules or provided design.","https://prnt.sc/-ZLYxv91qAl0","Frontend","Closed","Closed","","","","","","","","","","","","","","","","","","","","","","",""
+"25","Bug Title: Autoplay Rounds Disappear and Do Not Resume After Free Spin
+Steps to Reproduce:
+1. Launch the game.
+2. Open Autoplay and select a specific number of rounds.
+3. Start Autoplay.
+4. Trigger a Free Spin during the Autoplay session.
+5. Complete the Free Spin round.
+6. Observe the Autoplay status after returning to the base game.
+Actual Result:
+After the Free Spin round is completed, the remaining Autoplay rounds are no longer displayed, and Autoplay does not continue.","","Frontend","Fixed","New","","","","","","","","","","","","","","","","","","","","","","",""
+"26","Bug Title :bet Multiplier 20x 
+Steps to Reproduce:
+1.Launch the game.
+2.Open the Bet Multiplier popup.
+3.Observe the clickable boundary of the button.
+Actual Result:After reaching the minimum/maximum boundary, the + / − button is still clickable and responds to user clicks.","https://prnt.sc/cR_FG7CwldZO","Frontend","Closed","Closed","","","","","","","","","","","","","","","","","","","","","","",""
+"27","Bug Title: Sound Settings Remain Disabled After Reopening the Game(all buttons)
+Steps to Reproduce:
+1. Launch the game.
+2. Turn OFF the Sound and Music buttons.(all buttons)
+3. Exit the game.
+4. Reopen the game.
+5. Observe the Sound and Music button states.
+Actual Result:
+Sound and Music buttons remain OFF after reopening the game.","","Frontend","Closed","Closed","Check all function ","","","","","","","","","","","","","","","","","","","","","",""
+"28","Remove Intro Screen Option from game system  Settings","","Frontend","Closed","Closed","","","","","","","","","","","","","","","","","","","","","","",""
+"29","Bug Title: Menu and Game Rules Buttons Become Disabled During Reel Spin
+Actual Result:
+When the reels are spinning, the Menu and Game Rules buttons become disabled and cannot be clicked.","","Frontend","Closed","Closed","","","","","","","","","","","","","","","","","","","","","","",""
+"30","Bug Title: Reel Animation Stutters After Refreshing the Game
+Steps to Reproduce:
+1. Launch the game.
+2. Play the game for a few rounds.
+3. Refresh the browser/game.
+4. Start playing again.
+5. Click the Spin button.
+6. Observe the reel animation.
+Actual Result:  
+After refreshing the game, the reels stutter or lag during the spinning animation instead of moving smoothly.","https://www.awesomescreenshot.com/video/58915278?key=896db0abb365e27c7778e9c0c661177b","Frontend","New","New","","","","","","","","","","","","","","","","","","","","","","",""
+"31","Bug Title: Unwanted Vertical Scrollbar Appears After Refreshing the Game
+Steps to Reproduce:
+1. Launch the game.
+2. Refresh the browser/game.
+3. Wait for the game to reload.
+4.Observe the right side of the game screen.
+Actual Result:
+A vertical scrollbar appears on the right side after refreshing the game.","","Frontend","New","New","","Iframe Issue","","","","","","","","","","","","","","","","","","","","",""
+"32","Rules>> Sticky Wild Rules Are Not Clearly Defined in the Game Rules.","https://prnt.sc/AesdnFttEXW_
+https://prnt.sc/AesdnFttEXW_","Frontend","New","New","","","","","","","","","","","","","","","","","","","","","","",""
+"33","Insufficient Funds Popup title  text font size  Decrease","","Frontend","Closed","Closed","","","","","","","","","","","","","","","","","","","","","","",""
+"34","payout amount is overlapping with the symbol image instead of being displayed properly beside it.","https://prnt.sc/L7BOx2UoQLvc","Frontend","New","New","","","","","","","","","","","","","","","","","","","","","","",""
+"35","settings and menu buttons not disable.","https://prnt.sc/_4VFCvmq1vf8","Frontend","New","New","","","","","","","","","","","","","","","","","","","","","","",""
+"36","Show an alert on the game screen when the user loses their internet connection.","","Frontend","New","New","","","","","","","","","","","","","","","","","","","","","","",""
+"37","Spacebar Functionality Is Not Available to Close the Congratulations Popup.","","Frontend","New","New","","","","","","","","","","","","","","","","","","","","","","",""
+"38","Left Reel Border Is Misaligned","https://prnt.sc/7wiqlC0lEVsP","Frontend","New","New","","","","","","","","","","","","","","","","","","","","","","",""
+"39","game screen becomes darkened with a blue overlay when the user clicks outside the game area.","","Frontend","New","New","https://prnt.sc/S6EgOTn7FNk_","","","","","","","","","","","","","","","","","","","","","",""
+"40","","","Frontend","New","New","","","","","","","","","","","","","","","","","","","","","","",""
+"41","","","Frontend","New","New","","","","","","","","","","","","","","","","","","","","","","",""
+"42","","","Frontend","New","New","","","","","","","","","","","","","","","","","","","","","","",""
+"43","","","Frontend","New","New","","","","","","","","","","","","","","","","","","","","","","",""
+"44","","","Frontend","New","New","","","","","","","","","","","","","","","","","","","","","","",""
+"45","","","Frontend","New","New","","","","","","","","","","","","","","","","","","","","","","",""
+"46","","","Frontend","New","New","","","","","","","","","","","","","","","","","","","","","","",""
+"47","","","Frontend","New","New","","","","","","","","","","","","","","","","","","","","","","",""
+"48","","","Frontend","New","New","","","","","","","","","","","","","","","","","","","","","","",""
+"49","","","Frontend","New","New","","","","","","","","","","","","","","","","","","","","","","",""
+"50","","","Frontend","New","New","","","","","","","","","","","","","","","","","","","","","","",""
+"51","","","Frontend","New","New","","","","","","","","","","","","","","","","","","","","","","",""
+"52","","","Frontend","New","New","","","","","","","","","","","","","","","","","","","","","","",""
+"53","","","Frontend","New","New","","","","","","","","","","","","","","","","","","","","","","",""
+"54","","","Frontend","New","New","","","","","","","","","","","","","","","","","","","","","","",""

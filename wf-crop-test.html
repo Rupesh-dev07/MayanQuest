@@ -1,0 +1,20 @@
+<!doctype html><html><body style="margin:0;background:#222">
+<script type="module">
+import { Application, Assets, Sprite, Container } from "pixi.js";
+import { createWaterfalls } from "/src/animations/waterfall.js";
+import { createFlames } from "/src/animations/flame.js";
+import { GAME_CONFIG } from "/src/config/gameConfig.js";
+const which = new URLSearchParams(location.search).get("f") === "l" ? 0 : 1;
+const app = new Application();
+await app.init({ width: 380, height: 760, background: 0x222222, antialias: true });
+document.body.appendChild(app.canvas);
+const world = new Container();
+app.stage.addChild(world);
+const bg = new Sprite(await Assets.load("/assets/sprites/background/BG.webp"));
+world.addChild(bg);
+createWaterfalls(world, GAME_CONFIG.landscape.waterfalls, 1);
+createFlames(world, GAME_CONFIG.landscape.flames, 2);
+const f = GAME_CONFIG.landscape.flames[which];
+world.scale.set(2.6);
+world.position.set(190 - f.x * 2.6, 430 - f.y * 2.6);
+</script></body></html>

@@ -1,0 +1,17 @@
+icon 7_.webp
+size:1258,780
+filter:Linear,Linear
+7 face
+bounds:970,15,218,245
+7 frame
+bounds:714,2,258,254
+offsets:1,1,260,256
+rotate:90
+Back Glow
+bounds:2,49,729,710
+offsets:9,55,742,771
+rotate:90
+Circle glow_01
+bounds:714,262,516,542
+offsets:25,30,566,603
+rotate:90

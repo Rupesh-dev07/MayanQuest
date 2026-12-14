@@ -1,0 +1,26 @@
+icon 13.webp
+size:1533,714
+filter:Linear,Linear
+13 frame
+bounds:1277,454,258,254
+offsets:1,1,260,256
+rotate:90
+13-fa_
+bounds:733,16,199,178
+offsets:0,0,202,178
+13-fa_glow
+bounds:934,16,198,178
+offsets:0,0,202,178
+13-face
+bounds:1277,226,226,196
+rotate:90
+13-face_glow
+bounds:1277,28,225,196
+offsets:0,0,226,196
+Back Glow
+bounds:2,2,729,710
+offsets:9,55,742,771
+Circle glow_01
+bounds:733,196,516,542
+offsets:25,30,566,603
+rotate:90

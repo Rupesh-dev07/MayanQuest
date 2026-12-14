@@ -1,0 +1,22 @@
+scatter.webp
+size:1251,970
+filter:Linear,Linear
+2 frame
+bounds:2,2,258,254
+offsets:1,1,260,256
+Back Glow
+bounds:2,258,729,710
+offsets:9,55,742,771
+Circle glow_01
+bounds:733,426,516,542
+offsets:25,30,566,603
+scatter1
+bounds:1076,255,166,169
+scatter2
+bounds:262,17,239,239
+scatter3
+bounds:1076,85,166,168
+smoke_01
+bounds:733,81,343,341
+offsets:98,96,512,512
+rotate:90

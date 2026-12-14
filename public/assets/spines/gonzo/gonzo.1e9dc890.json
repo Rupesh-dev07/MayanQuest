@@ -1,0 +1,3237 @@
+{
+    "skeleton": {
+        "hash": "Z1wDT97c5dw",
+        "spine": "4.3.23",
+        "x": -362.5,
+        "y": -251.5,
+        "width": 725,
+        "height": 503,
+        "images": "./img/",
+        "audio": "./audio"
+    },
+    "bones": [
+        {
+            "name": "root"
+        },
+        {
+            "name": "main",
+            "parent": "root"
+        },
+        {
+            "name": "bigWin",
+            "parent": "main"
+        },
+        {
+            "name": "hatDance",
+            "parent": "main"
+        },
+        {
+            "name": "moonDance",
+            "parent": "main",
+            "x": -1
+        },
+        {
+            "name": "danceBase",
+            "parent": "main"
+        },
+        {
+            "name": "beard",
+            "parent": "main",
+            "rotation": -0.03
+        },
+        {
+            "name": "entry",
+            "parent": "main"
+        },
+        {
+            "name": "head",
+            "parent": "main"
+        },
+        {
+            "name": "map",
+            "parent": "main"
+        },
+        {
+            "name": "breath",
+            "parent": "main"
+        },
+        {
+            "name": "FreeSpin",
+            "parent": "main"
+        },
+        {
+            "name": "Intro",
+            "parent": "FreeSpin"
+        },
+        {
+            "name": "Outro",
+            "parent": "FreeSpin"
+        },
+        {
+            "name": "WheelOutro",
+            "parent": "FreeSpin"
+        },
+        {
+            "name": "Wheel",
+            "parent": "WheelOutro"
+        },
+        {
+            "name": "Shadow",
+            "parent": "WheelOutro"
+        },
+        {
+            "name": "gonzoHatPosition",
+            "parent": "bigWin"
+        }
+    ],
+    "slots": [
+        {
+            "name": "BigWin-High_all-bigWin",
+            "bone": "bigWin",
+            "attachment": "BigWin/bigWin000"
+        },
+        {
+            "name": "Dance-High-Hat-hat",
+            "bone": "hatDance",
+            "attachment": "Dance/Hat/hat1"
+        },
+        {
+            "name": "Dance-High-moon-moon",
+            "bone": "moonDance",
+            "attachment": "Dance/moon/moon1"
+        },
+        {
+            "name": "Dance-High-base-base",
+            "bone": "danceBase",
+            "attachment": "Dance/base/base1"
+        },
+        {
+            "name": "Beard-high-beard",
+            "bone": "beard",
+            "attachment": "Beard/beard"
+        },
+        {
+            "name": "entry-high-entry",
+            "bone": "entry",
+            "attachment": "entry/entry1"
+        },
+        {
+            "name": "head-high-head",
+            "bone": "head",
+            "attachment": "head/head1"
+        },
+        {
+            "name": "freeSpinIntro",
+            "bone": "Intro",
+            "attachment": "FreeSpin/Intro/HighAll000"
+        },
+        {
+            "name": "map-high-map",
+            "bone": "map",
+            "attachment": "map/map1"
+        },
+        {
+            "name": "breath-high-breath",
+            "bone": "breath",
+            "attachment": "breath/breath1"
+        },
+        {
+            "name": "freeSpinOutro",
+            "bone": "Outro",
+            "attachment": "FreeSpin/Outro/outroGonzo01"
+        },
+        {
+            "name": "FreeSpin-outroWheel",
+            "bone": "Wheel",
+            "attachment": "FreeSpin/outroWheel"
+        },
+        {
+            "name": "FreeSpin-outroWheelShadow",
+            "bone": "Shadow",
+            "attachment": "FreeSpin/outroWheelShadow"
+        },
+        {
+            "name": "gonzoPosition",
+            "bone": "gonzoHatPosition",
+            "attachment": "placeholder"
+        }
+    ],
+    "skins": [
+        {
+            "name": "default",
+            "attachments": {
+                "Beard-high-beard": {
+                    "Beard/beard": {
+                        "width": 170,
+                        "height": 312,
+                        "sequence": {
+                            "count": 112
+                        }
+                    }
+                },
+                "BigWin-High_all-bigWin": {
+                    "BigWin/bigWin000": {
+                        "path": "BigWin/bigWin",
+                        "x": 0.5,
+                        "y": 0.5,
+                        "width": 580,
+                        "height": 310,
+                        "sequence": {
+                            "count": 292,
+                            "start": 0,
+                            "digits": 3
+                        }
+                    }
+                },
+                "breath-high-breath": {
+                    "breath/breath1": {
+                        "path": "breath/breath",
+                        "width": 152,
+                        "height": 300,
+                        "sequence": {
+                            "count": 70
+                        }
+                    }
+                },
+                "Dance-High-base-base": {
+                    "Dance/base/base1": {
+                        "path": "Dance/base/base",
+                        "y": 0.5,
+                        "width": 273,
+                        "height": 310,
+                        "sequence": {
+                            "count": 325
+                        }
+                    }
+                },
+                "Dance-High-Hat-hat": {
+                    "Dance/Hat/hat1": {
+                        "path": "Dance/Hat/hat",
+                        "x": 0.5,
+                        "y": 0.5,
+                        "width": 267,
+                        "height": 427,
+                        "sequence": {
+                            "count": 77
+                        }
+                    }
+                },
+                "Dance-High-moon-moon": {
+                    "Dance/moon/moon1": {
+                        "path": "Dance/moon/moon",
+                        "x": 0.5,
+                        "width": 294,
+                        "height": 312,
+                        "sequence": {
+                            "count": 135
+                        }
+                    }
+                },
+                "entry-high-entry": {
+                    "entry/entry1": {
+                        "path": "entry/entry",
+                        "width": 1,
+                        "height": 1,
+                        "sequence": {
+                            "count": 24
+                        }
+                    }
+                },
+                "FreeSpin-outroWheel": {
+                    "FreeSpin/outroWheel": {
+                        "width": 503,
+                        "height": 503
+                    }
+                },
+                "FreeSpin-outroWheelShadow": {
+                    "FreeSpin/outroWheelShadow": {
+                        "width": 503,
+                        "height": 503
+                    }
+                },
+                "freeSpinIntro": {
+                    "FreeSpin/Intro/HighAll000": {
+                        "path": "FreeSpin/Intro/HighAll",
+                        "y": 0.5,
+                        "width": 725,
+                        "height": 372,
+                        "sequence": {
+                            "count": 157,
+                            "start": 0,
+                            "digits": 3
+                        }
+                    }
+                },
+                "freeSpinOutro": {
+                    "FreeSpin/Outro/outroGonzo01": {
+                        "path": "FreeSpin/Outro/outroGonzo",
+                        "width": 478,
+                        "height": 302,
+                        "sequence": {
+                            "count": 77,
+                            "digits": 2
+                        }
+                    }
+                },
+                "gonzoPosition": {
+                    "placeholder": {
+                        "width": 1,
+                        "height": 1
+                    }
+                },
+                "head-high-head": {
+                    "head/head1": {
+                        "path": "head/head",
+                        "x": 0.5,
+                        "width": 154,
+                        "height": 300,
+                        "sequence": {
+                            "count": 70
+                        }
+                    }
+                },
+                "map-high-map": {
+                    "map/map1": {
+                        "path": "map/map",
+                        "x": 0.5,
+                        "y": 0.5,
+                        "width": 224,
+                        "height": 326,
+                        "sequence": {
+                            "count": 156
+                        }
+                    }
+                }
+            }
+        }
+    ],
+    "events": {
+        "hatMaskStarts": {},
+        "hatMaskStops": {}
+    },
+    "animations": {
+        "bigWin_In": {
+            "slots": {
+                "Beard-high-beard": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "breath-high-breath": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "Dance-High-base-base": {
+                    "attachment": [
+                        {}
+                    ]
+                },
+                "Dance-High-Hat-hat": {
+                    "attachment": [
+                        {}
+                    ]
+                },
+                "Dance-High-moon-moon": {
+                    "attachment": [
+                        {}
+                    ]
+                },
+                "entry-high-entry": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "FreeSpin-outroWheel": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "FreeSpin-outroWheelShadow": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "freeSpinIntro": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "freeSpinOutro": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "head-high-head": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "map-high-map": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                }
+            },
+            "bones": {
+                "bigWin": {
+                    "translate": [
+                        {
+                            "x": 206.2,
+                            "curve": "stepped"
+                        },
+                        {
+                            "time": 1.8666667,
+                            "x": 206.2
+                        },
+                        {
+                            "time": 2.1333334,
+                            "x": 314.09
+                        }
+                    ]
+                },
+                "gonzoHatPosition": {
+                    "translate": [
+                        {
+                            "x": -212.46,
+                            "y": 117.1,
+                            "curve": "stepped"
+                        },
+                        {
+                            "time": 2.5,
+                            "x": -212.46,
+                            "y": 117.1,
+                            "curve": [
+                                2.504,
+                                -212.46,
+                                2.53,
+                                144.01,
+                                2.504,
+                                117.1,
+                                2.53,
+                                -72.2
+                            ]
+                        },
+                        {
+                            "time": 2.733333,
+                            "x": 144.01,
+                            "y": -72.2,
+                            "curve": [
+                                2.8,
+                                144.01,
+                                2.867,
+                                226.32,
+                                2.8,
+                                -72.2,
+                                2.867,
+                                26.38
+                            ]
+                        },
+                        {
+                            "time": 2.9333334,
+                            "x": 226.32,
+                            "y": 26.38,
+                            "curve": [
+                                3.6,
+                                226.32,
+                                4.267,
+                                222.31,
+                                3.6,
+                                26.38,
+                                4.267,
+                                16.59
+                            ]
+                        },
+                        {
+                            "time": 4.933333,
+                            "x": 222.31,
+                            "y": 16.59
+                        }
+                    ]
+                }
+            },
+            "attachments": {
+                "default": {
+                    "BigWin-High_all-bigWin": {
+                        "BigWin/bigWin000": {
+                            "sequence": [
+                                {
+                                    "mode": "loop",
+                                    "delay": 0.0333
+                                },
+                                {
+                                    "time": 4.933333,
+                                    "mode": "loop",
+                                    "index": 148
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        "bigWin_In_portrait": {
+            "slots": {
+                "Beard-high-beard": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "breath-high-breath": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "Dance-High-base-base": {
+                    "attachment": [
+                        {}
+                    ]
+                },
+                "Dance-High-Hat-hat": {
+                    "attachment": [
+                        {}
+                    ]
+                },
+                "Dance-High-moon-moon": {
+                    "attachment": [
+                        {}
+                    ]
+                },
+                "entry-high-entry": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "FreeSpin-outroWheel": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "FreeSpin-outroWheelShadow": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "freeSpinIntro": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "freeSpinOutro": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "head-high-head": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "map-high-map": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                }
+            },
+            "bones": {
+                "bigWin": {
+                    "translate": [
+                        {
+                            "x": 206.2,
+                            "curve": "stepped"
+                        },
+                        {
+                            "time": 1.8666667,
+                            "x": 206.2
+                        },
+                        {
+                            "time": 2.1333334,
+                            "x": 46.9
+                        }
+                    ]
+                },
+                "gonzoHatPosition": {
+                    "translate": [
+                        {
+                            "x": -212.46,
+                            "y": 117.1,
+                            "curve": "stepped"
+                        },
+                        {
+                            "time": 2.5,
+                            "x": -212.46,
+                            "y": 117.1,
+                            "curve": [
+                                2.504,
+                                -212.46,
+                                2.53,
+                                144.01,
+                                2.504,
+                                117.1,
+                                2.53,
+                                -72.2
+                            ]
+                        },
+                        {
+                            "time": 2.733333,
+                            "x": 144.01,
+                            "y": -72.2,
+                            "curve": [
+                                2.8,
+                                144.01,
+                                2.867,
+                                226.32,
+                                2.8,
+                                -72.2,
+                                2.867,
+                                26.38
+                            ]
+                        },
+                        {
+                            "time": 2.9333334,
+                            "x": 226.32,
+                            "y": 26.38,
+                            "curve": [
+                                3.6,
+                                226.32,
+                                4.267,
+                                222.31,
+                                3.6,
+                                26.38,
+                                4.267,
+                                16.59
+                            ]
+                        },
+                        {
+                            "time": 4.933333,
+                            "x": 222.31,
+                            "y": 16.59
+                        }
+                    ]
+                }
+            },
+            "attachments": {
+                "default": {
+                    "BigWin-High_all-bigWin": {
+                        "BigWin/bigWin000": {
+                            "sequence": [
+                                {
+                                    "mode": "loop",
+                                    "delay": 0.0333
+                                },
+                                {
+                                    "time": 4.933333,
+                                    "mode": "loop",
+                                    "index": 148
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        "bigWin_middle": {
+            "slots": {
+                "Beard-high-beard": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "breath-high-breath": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "Dance-High-base-base": {
+                    "attachment": [
+                        {}
+                    ]
+                },
+                "Dance-High-Hat-hat": {
+                    "attachment": [
+                        {}
+                    ]
+                },
+                "Dance-High-moon-moon": {
+                    "attachment": [
+                        {}
+                    ]
+                },
+                "entry-high-entry": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "FreeSpin-outroWheel": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "FreeSpin-outroWheelShadow": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "freeSpinIntro": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "freeSpinOutro": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "head-high-head": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "map-high-map": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                }
+            },
+            "bones": {
+                "bigWin": {
+                    "translate": [
+                        {
+                            "x": 314.09
+                        }
+                    ]
+                },
+                "gonzoHatPosition": {
+                    "translate": [
+                        {
+                            "x": 222.31,
+                            "y": 16.59
+                        }
+                    ]
+                }
+            },
+            "attachments": {
+                "default": {
+                    "BigWin-High_all-bigWin": {
+                        "BigWin/bigWin000": {
+                            "sequence": [
+                                {
+                                    "mode": "loop",
+                                    "index": 114,
+                                    "delay": 0.0333
+                                },
+                                {
+                                    "time": 1.6333333,
+                                    "mode": "onceReverse",
+                                    "index": 128
+                                },
+                                {
+                                    "time": 3.266667,
+                                    "mode": "onceReverse",
+                                    "index": 177
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        "bigWin_middle_portrait": {
+            "slots": {
+                "Beard-high-beard": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "breath-high-breath": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "Dance-High-base-base": {
+                    "attachment": [
+                        {}
+                    ]
+                },
+                "Dance-High-Hat-hat": {
+                    "attachment": [
+                        {}
+                    ]
+                },
+                "Dance-High-moon-moon": {
+                    "attachment": [
+                        {}
+                    ]
+                },
+                "entry-high-entry": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "FreeSpin-outroWheel": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "FreeSpin-outroWheelShadow": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "freeSpinIntro": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "freeSpinOutro": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "head-high-head": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "map-high-map": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                }
+            },
+            "bones": {
+                "bigWin": {
+                    "translate": [
+                        {
+                            "x": 46.9
+                        }
+                    ]
+                },
+                "gonzoHatPosition": {
+                    "translate": [
+                        {
+                            "x": 222.31,
+                            "y": 16.59
+                        }
+                    ]
+                }
+            },
+            "attachments": {
+                "default": {
+                    "BigWin-High_all-bigWin": {
+                        "BigWin/bigWin000": {
+                            "sequence": [
+                                {
+                                    "mode": "loop",
+                                    "index": 114,
+                                    "delay": 0.0333
+                                },
+                                {
+                                    "time": 1.6333333,
+                                    "mode": "onceReverse",
+                                    "index": 128
+                                },
+                                {
+                                    "time": 3.266667,
+                                    "mode": "onceReverse",
+                                    "index": 177
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        "bigWin_Out": {
+            "slots": {
+                "Beard-high-beard": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "breath-high-breath": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "Dance-High-base-base": {
+                    "attachment": [
+                        {}
+                    ]
+                },
+                "Dance-High-Hat-hat": {
+                    "attachment": [
+                        {}
+                    ]
+                },
+                "Dance-High-moon-moon": {
+                    "attachment": [
+                        {}
+                    ]
+                },
+                "entry-high-entry": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "FreeSpin-outroWheel": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "FreeSpin-outroWheelShadow": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "freeSpinIntro": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "freeSpinOutro": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "head-high-head": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "map-high-map": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                }
+            },
+            "bones": {
+                "bigWin": {
+                    "translate": [
+                        {
+                            "x": 314.09,
+                            "curve": "stepped"
+                        },
+                        {
+                            "time": 2.1,
+                            "x": 314.09
+                        },
+                        {
+                            "time": 2.4333334,
+                            "x": 206.2
+                        }
+                    ]
+                },
+                "gonzoHatPosition": {
+                    "translate": [
+                        {
+                            "x": 222.31,
+                            "y": 16.59
+                        },
+                        {
+                            "time": 0.4,
+                            "x": 211.28,
+                            "y": 18.66
+                        },
+                        {
+                            "time": 0.5333333,
+                            "x": 205.07,
+                            "y": -0.66
+                        },
+                        {
+                            "time": 0.6666667,
+                            "x": 159.74,
+                            "y": -22.24
+                        },
+                        {
+                            "time": 0.7666666,
+                            "x": 106.42,
+                            "y": -17.9,
+                            "curve": "stepped"
+                        },
+                        {
+                            "time": 1.7,
+                            "x": 106.42,
+                            "y": -17.9
+                        },
+                        {
+                            "time": 2.533333,
+                            "x": -212.46,
+                            "y": 117.1
+                        }
+                    ]
+                }
+            },
+            "attachments": {
+                "default": {
+                    "BigWin-High_all-bigWin": {
+                        "BigWin/bigWin000": {
+                            "sequence": [
+                                {
+                                    "mode": "loop",
+                                    "index": 163,
+                                    "delay": 0.0333
+                                },
+                                {
+                                    "time": 4.266667,
+                                    "mode": "loop",
+                                    "index": 291
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        "bigWin_Out_portrait": {
+            "slots": {
+                "Beard-high-beard": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "breath-high-breath": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "Dance-High-base-base": {
+                    "attachment": [
+                        {}
+                    ]
+                },
+                "Dance-High-Hat-hat": {
+                    "attachment": [
+                        {}
+                    ]
+                },
+                "Dance-High-moon-moon": {
+                    "attachment": [
+                        {}
+                    ]
+                },
+                "entry-high-entry": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "FreeSpin-outroWheel": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "FreeSpin-outroWheelShadow": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "freeSpinIntro": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "freeSpinOutro": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "head-high-head": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "map-high-map": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                }
+            },
+            "bones": {
+                "bigWin": {
+                    "translate": [
+                        {
+                            "x": 46.9,
+                            "curve": "stepped"
+                        },
+                        {
+                            "time": 2.1,
+                            "x": 46.9
+                        },
+                        {
+                            "time": 2.4333334,
+                            "x": 206.2
+                        }
+                    ]
+                },
+                "gonzoHatPosition": {
+                    "translate": [
+                        {
+                            "x": 222.31,
+                            "y": 16.59
+                        },
+                        {
+                            "time": 0.4,
+                            "x": 211.28,
+                            "y": 18.66
+                        },
+                        {
+                            "time": 0.5333333,
+                            "x": 205.07,
+                            "y": -0.66
+                        },
+                        {
+                            "time": 0.6666667,
+                            "x": 159.74,
+                            "y": -22.24
+                        },
+                        {
+                            "time": 0.7666666,
+                            "x": 106.42,
+                            "y": -17.9,
+                            "curve": "stepped"
+                        },
+                        {
+                            "time": 1.7,
+                            "x": 106.42,
+                            "y": -17.9
+                        },
+                        {
+                            "time": 2.533333,
+                            "x": -212.46,
+                            "y": 117.1
+                        }
+                    ]
+                }
+            },
+            "attachments": {
+                "default": {
+                    "BigWin-High_all-bigWin": {
+                        "BigWin/bigWin000": {
+                            "sequence": [
+                                {
+                                    "mode": "loop",
+                                    "index": 163,
+                                    "delay": 0.0333
+                                },
+                                {
+                                    "time": 4.266667,
+                                    "mode": "loop",
+                                    "index": 291
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        "FreeSpinIntro": {
+            "slots": {
+                "Beard-high-beard": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "BigWin-High_all-bigWin": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "breath-high-breath": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "Dance-High-base-base": {
+                    "attachment": [
+                        {}
+                    ]
+                },
+                "Dance-High-Hat-hat": {
+                    "attachment": [
+                        {}
+                    ]
+                },
+                "Dance-High-moon-moon": {
+                    "attachment": [
+                        {}
+                    ]
+                },
+                "entry-high-entry": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "FreeSpin-outroWheel": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "FreeSpin-outroWheelShadow": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "freeSpinOutro": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "head-high-head": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "map-high-map": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                }
+            },
+            "bones": {
+                "bigWin": {
+                    "translate": [
+                        {
+                            "x": 308
+                        }
+                    ]
+                },
+                "FreeSpin": {
+                    "translate": [
+                        {
+                            "x": -5.35,
+                            "y": -4.29
+                        }
+                    ]
+                },
+                "gonzoHatPosition": {
+                    "translate": [
+                        {
+                            "x": -315.93,
+                            "y": 117.1
+                        }
+                    ]
+                },
+                "head": {
+                    "translate": [
+                        {
+                            "x": 10.69,
+                            "y": 4.58
+                        }
+                    ]
+                },
+                "Intro": {
+                    "translate": [
+                        {
+                            "x": 284.76,
+                            "y": 41.37,
+                            "curve": "stepped"
+                        },
+                        {
+                            "time": 2.666667,
+                            "x": 284.76,
+                            "y": 41.37
+                        },
+                        {
+                            "time": 3.166667,
+                            "x": 394.44,
+                            "y": 41.37,
+                            "curve": "stepped"
+                        },
+                        {
+                            "time": 3.666667,
+                            "x": 394.44,
+                            "y": 41.37
+                        },
+                        {
+                            "time": 4.6,
+                            "x": 394.44,
+                            "y": -124.41
+                        }
+                    ]
+                }
+            },
+            "attachments": {
+                "default": {
+                    "freeSpinIntro": {
+                        "FreeSpin/Intro/HighAll000": {
+                            "sequence": [
+                                {
+                                    "mode": "loop",
+                                    "delay": 0.0333
+                                },
+                                {
+                                    "time": 5.2,
+                                    "index": 156
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        "FreeSpinIntro_portrait": {
+            "slots": {
+                "Beard-high-beard": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "BigWin-High_all-bigWin": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "breath-high-breath": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "Dance-High-base-base": {
+                    "attachment": [
+                        {}
+                    ]
+                },
+                "Dance-High-Hat-hat": {
+                    "attachment": [
+                        {}
+                    ]
+                },
+                "Dance-High-moon-moon": {
+                    "attachment": [
+                        {}
+                    ]
+                },
+                "entry-high-entry": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "FreeSpin-outroWheel": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "FreeSpin-outroWheelShadow": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "freeSpinOutro": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "head-high-head": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "map-high-map": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                }
+            },
+            "bones": {
+                "bigWin": {
+                    "translate": [
+                        {
+                            "x": 308
+                        }
+                    ]
+                },
+                "FreeSpin": {
+                    "translate": [
+                        {
+                            "x": -5.35,
+                            "y": -4.29
+                        }
+                    ]
+                },
+                "gonzoHatPosition": {
+                    "translate": [
+                        {
+                            "x": -315.93,
+                            "y": 117.1
+                        }
+                    ]
+                },
+                "head": {
+                    "translate": [
+                        {
+                            "x": 10.69,
+                            "y": 4.58
+                        }
+                    ]
+                },
+                "Intro": {
+                    "translate": [
+                        {
+                            "x": 284.76,
+                            "y": 41.37,
+                            "curve": "stepped"
+                        },
+                        {
+                            "time": 2.7,
+                            "x": 284.76,
+                            "y": 41.37
+                        },
+                        {
+                            "time": 3.6,
+                            "x": 934.95,
+                            "y": 35.49
+                        }
+                    ]
+                }
+            },
+            "attachments": {
+                "default": {
+                    "freeSpinIntro": {
+                        "FreeSpin/Intro/HighAll000": {
+                            "sequence": [
+                                {
+                                    "mode": "loop",
+                                    "delay": 0.0333
+                                },
+                                {
+                                    "time": 3.033333,
+                                    "mode": "loop",
+                                    "index": 91,
+                                    "delay": 0.0833
+                                },
+                                {
+                                    "time": 3.6,
+                                    "mode": "loop",
+                                    "index": 95,
+                                    "delay": 0.0333
+                                },
+                                {
+                                    "time": 5.2,
+                                    "index": 156
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        "FreeSpinOutro": {
+            "slots": {
+                "Beard-high-beard": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "BigWin-High_all-bigWin": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "breath-high-breath": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "Dance-High-base-base": {
+                    "attachment": [
+                        {}
+                    ]
+                },
+                "Dance-High-Hat-hat": {
+                    "attachment": [
+                        {}
+                    ]
+                },
+                "Dance-High-moon-moon": {
+                    "attachment": [
+                        {}
+                    ]
+                },
+                "entry-high-entry": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "FreeSpin-outroWheel": {
+                    "rgba": [
+                        {
+                            "time": 2.9333334,
+                            "color": "ffffffff"
+                        },
+                        {
+                            "time": 2.966667,
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "FreeSpin-outroWheelShadow": {
+                    "rgba": [
+                        {
+                            "time": 2.9333334,
+                            "color": "ffffffff"
+                        },
+                        {
+                            "time": 2.966667,
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "freeSpinIntro": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "head-high-head": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "map-high-map": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                }
+            },
+            "bones": {
+                "bigWin": {
+                    "translate": [
+                        {
+                            "x": 308
+                        }
+                    ]
+                },
+                "FreeSpin": {
+                    "translate": [
+                        {
+                            "x": 22.35,
+                            "y": 5.71
+                        }
+                    ]
+                },
+                "gonzoHatPosition": {
+                    "translate": [
+                        {
+                            "x": -315.93,
+                            "y": 117.1
+                        }
+                    ]
+                },
+                "head": {
+                    "translate": [
+                        {
+                            "x": 10.69,
+                            "y": 4.58
+                        }
+                    ]
+                },
+                "Outro": {
+                    "translate": [
+                        {
+                            "x": 134.11,
+                            "y": -2.36
+                        }
+                    ]
+                },
+                "Wheel": {
+                    "rotate": [
+                        {
+                            "time": 1.7333333
+                        },
+                        {
+                            "time": 2.966667,
+                            "value": 283.9
+                        }
+                    ]
+                },
+                "WheelOutro": {
+                    "translate": [
+                        {
+                            "x": 2992.23,
+                            "y": 99.1
+                        },
+                        {
+                            "time": 1.7333333,
+                            "x": 1365.74,
+                            "y": 99.1
+                        },
+                        {
+                            "time": 2.966667,
+                            "x": -542.35,
+                            "y": 99.1
+                        }
+                    ]
+                }
+            },
+            "attachments": {
+                "default": {
+                    "freeSpinOutro": {
+                        "FreeSpin/Outro/outroGonzo01": {
+                            "sequence": [
+                                {
+                                    "mode": "loop",
+                                    "delay": 0.0333
+                                },
+                                {
+                                    "time": 2.533333,
+                                    "index": 76
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        "GonozEntry": {
+            "slots": {
+                "Beard-high-beard": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "BigWin-High_all-bigWin": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "breath-high-breath": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "Dance-High-base-base": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "Dance-High-Hat-hat": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "Dance-High-moon-moon": {
+                    "attachment": [
+                        {}
+                    ]
+                },
+                "FreeSpin-outroWheel": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "FreeSpin-outroWheelShadow": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "freeSpinIntro": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "freeSpinOutro": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "head-high-head": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "map-high-map": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                }
+            },
+            "bones": {
+                "bigWin": {
+                    "translate": [
+                        {
+                            "x": 308
+                        }
+                    ]
+                },
+                "entry": {
+                    "translate": [
+                        {
+                            "x": 14.96,
+                            "y": 6.53
+                        }
+                    ]
+                },
+                "gonzoHatPosition": {
+                    "translate": [
+                        {
+                            "x": -315.93,
+                            "y": 117.1
+                        }
+                    ]
+                }
+            },
+            "attachments": {
+                "default": {
+                    "Dance-High-base-base": {
+                        "Dance/base/base1": {
+                            "sequence": [
+                                {
+                                    "mode": "loop",
+                                    "index": 131,
+                                    "delay": 0.0333
+                                }
+                            ]
+                        }
+                    },
+                    "entry-high-entry": {
+                        "entry/entry1": {
+                            "sequence": [
+                                {
+                                    "mode": "loop",
+                                    "delay": 0.0333
+                                },
+                                {
+                                    "time": 0.7666666,
+                                    "index": 23
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        "Gonzobeard": {
+            "slots": {
+                "BigWin-High_all-bigWin": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "breath-high-breath": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "Dance-High-base-base": {
+                    "attachment": [
+                        {}
+                    ]
+                },
+                "Dance-High-Hat-hat": {
+                    "attachment": [
+                        {}
+                    ]
+                },
+                "Dance-High-moon-moon": {
+                    "attachment": [
+                        {}
+                    ]
+                },
+                "entry-high-entry": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "FreeSpin-outroWheel": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "FreeSpin-outroWheelShadow": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "freeSpinIntro": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "freeSpinOutro": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "head-high-head": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "map-high-map": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                }
+            },
+            "bones": {
+                "beard": {
+                    "translate": [
+                        {
+                            "x": 2.54,
+                            "y": 3.38
+                        }
+                    ]
+                },
+                "bigWin": {
+                    "translate": [
+                        {
+                            "x": 308
+                        }
+                    ]
+                },
+                "gonzoHatPosition": {
+                    "translate": [
+                        {
+                            "x": -315.93,
+                            "y": 117.1
+                        }
+                    ]
+                }
+            },
+            "attachments": {
+                "default": {
+                    "Beard-high-beard": {
+                        "Beard/beard": {
+                            "sequence": [
+                                {
+                                    "mode": "loop",
+                                    "delay": 0.0333
+                                },
+                                {
+                                    "time": 3.733333,
+                                    "mode": "loop"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        "Gonzobreath": {
+            "slots": {
+                "Beard-high-beard": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "BigWin-High_all-bigWin": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "Dance-High-base-base": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "Dance-High-Hat-hat": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "Dance-High-moon-moon": {
+                    "attachment": [
+                        {}
+                    ]
+                },
+                "entry-high-entry": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "FreeSpin-outroWheel": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "FreeSpin-outroWheelShadow": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "freeSpinIntro": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "freeSpinOutro": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "head-high-head": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "map-high-map": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                }
+            },
+            "bones": {
+                "bigWin": {
+                    "translate": [
+                        {
+                            "x": 308
+                        }
+                    ]
+                },
+                "breath": {
+                    "translate": [
+                        {
+                            "x": 13.31,
+                            "y": 3.47
+                        }
+                    ]
+                },
+                "gonzoHatPosition": {
+                    "translate": [
+                        {
+                            "x": -315.93,
+                            "y": 117.1
+                        }
+                    ]
+                }
+            },
+            "attachments": {
+                "default": {
+                    "breath-high-breath": {
+                        "breath/breath1": {
+                            "sequence": [
+                                {
+                                    "mode": "loop",
+                                    "delay": 0.0333
+                                },
+                                {
+                                    "time": 2.3,
+                                    "mode": "loop",
+                                    "index": 69
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        "gonzoCelebration": {
+            "slots": {
+                "Beard-high-beard": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "BigWin-High_all-bigWin": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "breath-high-breath": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "Dance-High-Hat-hat": {
+                    "attachment": [
+                        {}
+                    ]
+                },
+                "Dance-High-moon-moon": {
+                    "attachment": [
+                        {}
+                    ]
+                },
+                "entry-high-entry": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "FreeSpin-outroWheel": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "FreeSpin-outroWheelShadow": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "freeSpinIntro": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "freeSpinOutro": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "head-high-head": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "map-high-map": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                }
+            },
+            "bones": {
+                "bigWin": {
+                    "translate": [
+                        {
+                            "x": 308
+                        }
+                    ]
+                },
+                "danceBase": {
+                    "translate": [
+                        {
+                            "x": 59.44,
+                            "y": 6.15
+                        }
+                    ]
+                },
+                "gonzoHatPosition": {
+                    "translate": [
+                        {
+                            "x": -315.93,
+                            "y": 117.1
+                        }
+                    ]
+                }
+            },
+            "attachments": {
+                "default": {
+                    "Dance-High-base-base": {
+                        "Dance/base/base1": {
+                            "sequence": [
+                                {
+                                    "mode": "loop",
+                                    "delay": 0.0333
+                                },
+                                {
+                                    "time": 3.4,
+                                    "index": 102
+                                }
+                            ]
+                        }
+                    },
+                    "entry-high-entry": {
+                        "entry/entry1": {
+                            "sequence": [
+                                {
+                                    "mode": "loop",
+                                    "index": 14,
+                                    "delay": 0.0333
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        "gonzoDance": {
+            "slots": {
+                "Beard-high-beard": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "BigWin-High_all-bigWin": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "breath-high-breath": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "Dance-High-Hat-hat": {
+                    "attachment": [
+                        {}
+                    ]
+                },
+                "Dance-High-moon-moon": {
+                    "attachment": [
+                        {}
+                    ]
+                },
+                "entry-high-entry": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "FreeSpin-outroWheel": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "FreeSpin-outroWheelShadow": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "freeSpinIntro": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "freeSpinOutro": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "head-high-head": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "map-high-map": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                }
+            },
+            "bones": {
+                "bigWin": {
+                    "translate": [
+                        {
+                            "x": 308
+                        }
+                    ]
+                },
+                "danceBase": {
+                    "translate": [
+                        {
+                            "x": 58.94,
+                            "y": 5.22
+                        }
+                    ]
+                },
+                "gonzoHatPosition": {
+                    "translate": [
+                        {
+                            "x": -315.93,
+                            "y": 117.1
+                        }
+                    ]
+                }
+            },
+            "attachments": {
+                "default": {
+                    "Dance-High-base-base": {
+                        "Dance/base/base1": {
+                            "sequence": [
+                                {
+                                    "mode": "loop",
+                                    "index": 204,
+                                    "delay": 0.0333
+                                },
+                                {
+                                    "time": 4.033333
+                                }
+                            ]
+                        }
+                    },
+                    "entry-high-entry": {
+                        "entry/entry1": {
+                            "sequence": [
+                                {
+                                    "mode": "loop",
+                                    "index": 14,
+                                    "delay": 0.0333
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        "GonzoDanceHat": {
+            "slots": {
+                "Beard-high-beard": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "BigWin-High_all-bigWin": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "breath-high-breath": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "Dance-High-base-base": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "Dance-High-moon-moon": {
+                    "attachment": [
+                        {}
+                    ]
+                },
+                "entry-high-entry": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "FreeSpin-outroWheel": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "FreeSpin-outroWheelShadow": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "freeSpinIntro": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "freeSpinOutro": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "head-high-head": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "map-high-map": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                }
+            },
+            "bones": {
+                "bigWin": {
+                    "translate": [
+                        {
+                            "x": 308
+                        }
+                    ]
+                },
+                "gonzoHatPosition": {
+                    "translate": [
+                        {
+                            "x": -315.93,
+                            "y": 117.1
+                        }
+                    ]
+                },
+                "hatDance": {
+                    "translate": [
+                        {
+                            "x": 50.57,
+                            "y": 64.61
+                        }
+                    ]
+                }
+            },
+            "attachments": {
+                "default": {
+                    "Dance-High-Hat-hat": {
+                        "Dance/Hat/hat1": {
+                            "sequence": [
+                                {
+                                    "mode": "loop",
+                                    "delay": 0.0333
+                                },
+                                {
+                                    "time": 2.533333,
+                                    "mode": "loop",
+                                    "index": 76
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        "GonzoDanceMoon": {
+            "slots": {
+                "Beard-high-beard": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "BigWin-High_all-bigWin": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "breath-high-breath": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "Dance-High-base-base": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "Dance-High-Hat-hat": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "entry-high-entry": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "FreeSpin-outroWheel": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "FreeSpin-outroWheelShadow": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "freeSpinIntro": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "freeSpinOutro": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "head-high-head": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "map-high-map": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                }
+            },
+            "bones": {
+                "bigWin": {
+                    "translate": [
+                        {
+                            "x": 308
+                        }
+                    ]
+                },
+                "gonzoHatPosition": {
+                    "translate": [
+                        {
+                            "x": -315.93,
+                            "y": 117.1
+                        }
+                    ]
+                },
+                "moonDance": {
+                    "translate": [
+                        {
+                            "x": 65.28,
+                            "y": 7.54
+                        },
+                        {
+                            "time": 1.2,
+                            "x": 64.27,
+                            "y": 7.54
+                        },
+                        {
+                            "time": 2.4,
+                            "x": 690.48,
+                            "y": 7.54
+                        },
+                        {
+                            "time": 3.6333334,
+                            "x": 65.28,
+                            "y": 7.54
+                        }
+                    ]
+                }
+            },
+            "attachments": {
+                "default": {
+                    "Dance-High-moon-moon": {
+                        "Dance/moon/moon1": {
+                            "sequence": [
+                                {
+                                    "mode": "loop",
+                                    "delay": 0.0333
+                                },
+                                {
+                                    "time": 4.466666,
+                                    "mode": "loop",
+                                    "index": 134
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        "GonzoDanceMoon_portrait": {
+            "slots": {
+                "Beard-high-beard": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "BigWin-High_all-bigWin": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "breath-high-breath": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "Dance-High-base-base": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "Dance-High-Hat-hat": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "entry-high-entry": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "FreeSpin-outroWheel": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "FreeSpin-outroWheelShadow": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "freeSpinIntro": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "freeSpinOutro": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "head-high-head": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "map-high-map": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                }
+            },
+            "bones": {
+                "bigWin": {
+                    "translate": [
+                        {
+                            "x": 308
+                        }
+                    ]
+                },
+                "gonzoHatPosition": {
+                    "translate": [
+                        {
+                            "x": -315.93,
+                            "y": 117.1
+                        }
+                    ]
+                },
+                "moonDance": {
+                    "translate": [
+                        {
+                            "x": 65.28,
+                            "y": 7.54
+                        },
+                        {
+                            "time": 1.2,
+                            "x": 64.27,
+                            "y": 7.54
+                        },
+                        {
+                            "time": 2.4,
+                            "x": 416.64,
+                            "y": 7.54
+                        },
+                        {
+                            "time": 3.6333334,
+                            "x": 65.28,
+                            "y": 7.54
+                        }
+                    ]
+                }
+            },
+            "attachments": {
+                "default": {
+                    "Dance-High-moon-moon": {
+                        "Dance/moon/moon1": {
+                            "sequence": [
+                                {
+                                    "mode": "loop",
+                                    "delay": 0.0333
+                                },
+                                {
+                                    "time": 4.466666,
+                                    "mode": "loop",
+                                    "index": 134
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        "Gonzohead": {
+            "slots": {
+                "Beard-high-beard": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "BigWin-High_all-bigWin": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "breath-high-breath": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "Dance-High-base-base": {
+                    "attachment": [
+                        {}
+                    ]
+                },
+                "Dance-High-Hat-hat": {
+                    "attachment": [
+                        {}
+                    ]
+                },
+                "Dance-High-moon-moon": {
+                    "attachment": [
+                        {}
+                    ]
+                },
+                "entry-high-entry": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "FreeSpin-outroWheel": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "FreeSpin-outroWheelShadow": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "freeSpinIntro": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "freeSpinOutro": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "map-high-map": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                }
+            },
+            "bones": {
+                "bigWin": {
+                    "translate": [
+                        {
+                            "x": 308
+                        }
+                    ]
+                },
+                "FreeSpin": {
+                    "translate": [
+                        {
+                            "x": 10.69,
+                            "y": 4.58
+                        }
+                    ]
+                },
+                "gonzoHatPosition": {
+                    "translate": [
+                        {
+                            "x": -315.93,
+                            "y": 117.1
+                        }
+                    ]
+                },
+                "head": {
+                    "translate": [
+                        {
+                            "x": 12.94,
+                            "y": 3.51
+                        }
+                    ]
+                }
+            },
+            "attachments": {
+                "default": {
+                    "head-high-head": {
+                        "head/head1": {
+                            "sequence": [
+                                {
+                                    "mode": "loop",
+                                    "delay": 0.0333
+                                },
+                                {
+                                    "time": 2.3,
+                                    "mode": "loop",
+                                    "index": 69
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        "Gonzomap": {
+            "slots": {
+                "Beard-high-beard": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "BigWin-High_all-bigWin": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "breath-high-breath": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "Dance-High-base-base": {
+                    "attachment": [
+                        {}
+                    ]
+                },
+                "Dance-High-Hat-hat": {
+                    "attachment": [
+                        {}
+                    ]
+                },
+                "Dance-High-moon-moon": {
+                    "attachment": [
+                        {}
+                    ]
+                },
+                "entry-high-entry": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "FreeSpin-outroWheel": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "FreeSpin-outroWheelShadow": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "freeSpinIntro": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "freeSpinOutro": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "head-high-head": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                }
+            },
+            "bones": {
+                "bigWin": {
+                    "translate": [
+                        {
+                            "x": 308
+                        }
+                    ]
+                },
+                "gonzoHatPosition": {
+                    "translate": [
+                        {
+                            "x": -315.93,
+                            "y": 117.1
+                        }
+                    ]
+                },
+                "map": {
+                    "translate": [
+                        {
+                            "x": 29.38,
+                            "y": 2.8
+                        }
+                    ]
+                }
+            },
+            "attachments": {
+                "default": {
+                    "map-high-map": {
+                        "map/map1": {
+                            "sequence": [
+                                {
+                                    "mode": "loop",
+                                    "delay": 0.0333
+                                },
+                                {
+                                    "time": 5.166666,
+                                    "mode": "loop",
+                                    "index": 155
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        "gonzoRobotDance": {
+            "slots": {
+                "Beard-high-beard": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "BigWin-High_all-bigWin": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "breath-high-breath": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "Dance-High-Hat-hat": {
+                    "attachment": [
+                        {}
+                    ]
+                },
+                "Dance-High-moon-moon": {
+                    "attachment": [
+                        {}
+                    ]
+                },
+                "entry-high-entry": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "FreeSpin-outroWheel": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "FreeSpin-outroWheelShadow": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "freeSpinIntro": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "freeSpinOutro": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "head-high-head": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "map-high-map": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00"
+                        }
+                    ]
+                }
+            },
+            "bones": {
+                "bigWin": {
+                    "translate": [
+                        {
+                            "x": 308
+                        }
+                    ]
+                },
+                "danceBase": {
+                    "translate": [
+                        {
+                            "x": 59.19,
+                            "y": 6.17
+                        }
+                    ]
+                },
+                "gonzoHatPosition": {
+                    "translate": [
+                        {
+                            "x": -315.93,
+                            "y": 117.1
+                        }
+                    ]
+                }
+            },
+            "attachments": {
+                "default": {
+                    "Dance-High-base-base": {
+                        "Dance/base/base1": {
+                            "sequence": [
+                                {
+                                    "mode": "loop",
+                                    "index": 102,
+                                    "delay": 0.0333
+                                },
+                                {
+                                    "time": 3.4,
+                                    "index": 204
+                                }
+                            ]
+                        }
+                    },
+                    "entry-high-entry": {
+                        "entry/entry1": {
+                            "sequence": [
+                                {
+                                    "mode": "loop",
+                                    "index": 14,
+                                    "delay": 0.0333
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

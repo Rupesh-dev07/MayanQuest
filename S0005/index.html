@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/S0005/favicon.svg" />
+    <title>Pixi Slot Game</title>
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"
+    />
+    <style>:root{--app-height:1vh}*{box-sizing:border-box;margin:0;padding:0}html,body{width:100%;height:calc(var(--app-height) * 100);touch-action:none;overscroll-behavior:none;scrollbar-width:none;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent;-webkit-touch-callout:none;background:#000;overflow:hidden}html::-webkit-scrollbar{display:none}body::-webkit-scrollbar{display:none}::selection{background:0 0}canvas{outline:none}#root{width:100%;height:100%;position:fixed;inset:0;overflow:hidden}#loader-overlay{z-index:9999;opacity:1;background:#000;justify-content:center;align-items:center;transition:opacity .4s;display:flex;position:fixed;inset:0}#loader-overlay.hidden{opacity:0;pointer-events:none}#loader-gif{width:min(31vmin,167px);height:auto;display:block}</style>
+    <script type="module" crossorigin src="/S0005/assets/index-DXoACi0A.js"></script>
+    <link rel="modulepreload" crossorigin href="/S0005/assets/Geometry-BeZH8VXu.js">
+    <link rel="modulepreload" crossorigin href="/S0005/assets/Filter-DH7QRVDV.js">
+    <link rel="modulepreload" crossorigin href="/S0005/assets/canvasUtils-B81M6tgh.js">
+    <link rel="modulepreload" crossorigin href="/S0005/assets/Cache-DuqDJV9z.js">
+    <link rel="modulepreload" crossorigin href="/S0005/assets/GCManagedHash-CEc8ZT7s.js">
+    <link rel="modulepreload" crossorigin href="/S0005/assets/RenderTargetSystem-BrZp4hJf.js">
+    <link rel="modulepreload" crossorigin href="/S0005/assets/getTextureBatchBindGroup-CzGrziFn.js">
+    <link rel="modulepreload" crossorigin href="/S0005/assets/GraphicsContext-BxcdICTS.js">
+    <link rel="modulepreload" crossorigin href="/S0005/assets/CanvasPool-B_4O0hTF.js">
+    <link rel="modulepreload" crossorigin href="/S0005/assets/BufferResource-dm-DjypD.js">
+  </head>
+
+  <body>
+    <div id="loader-overlay">
+      <img id="loader-gif" alt="Loading" />
+    </div>
+
+    <div id="root"></div>
+
+
+    <script>
+      // Vite fills https://ik.imagekit.io/iyafbeire/playslot/S0005 from .env (same base as src/utils/assetUrl.js);
+      // left unreplaced when the variable is missing, so fall back to same origin.
+      const RAW_ASSET_BASE = "https://ik.imagekit.io/iyafbeire/playslot/S0005";
+      const ASSET_BASE = RAW_ASSET_BASE.startsWith("%")
+        ? ""
+        : RAW_ASSET_BASE.replace(/\/+$/, "");
+      // same as src/utils/assetUrl.js (this script can't import it)
+      const ASSET_QUERY = ASSET_BASE.includes("ik.imagekit.io")
+        ? "?tr=orig-true"
+        : "";
+      const assetUrl = (path) =>
+        `${ASSET_BASE}/${path.replace(/^\/+/, "")}${ASSET_QUERY}`;
+      const LOADER_GIF = assetUrl("/assets/sprites/loader/loader.gif");
+
+      /* Prevent scroll/gesture on mobile */
+      document.addEventListener("touchmove", (e) => e.preventDefault(), {
+        passive: false,
+      });
+      document.addEventListener("gesturestart", (e) => e.preventDefault(), {
+        passive: false,
+      });
+      document.addEventListener("gesturechange", (e) => e.preventDefault(), {
+        passive: false,
+      });
+      document.addEventListener("gestureend", (e) => e.preventDefault(), {
+        passive: false,
+      });
+
+      function setAppHeight() {
+        const h = window.visualViewport?.height || window.innerHeight;
+        document.documentElement.style.setProperty(
+          "--app-height",
+          `${h * 0.01}px`,
+        );
+      }
+
+      function loadLoaderGif() {
+        const gif = document.getElementById("loader-gif");
+        if (!gif) return;
+        // no broken-image icon if the file is missing
+        gif.onerror = () => (gif.style.visibility = "hidden");
+        gif.src = LOADER_GIF;
+      }
+
+      // Ensure loader is VISIBLE whenever the page/HMR reloads
+      function resetLoader() {
+        const overlay = document.getElementById("loader-overlay");
+        if (!overlay) return;
+        overlay.classList.remove("hidden");
+        overlay.style.display = "flex";
+        overlay.style.opacity = "1";
+      }
+
+      function onResize() {
+        setAppHeight();
+        document.dispatchEvent(
+          new CustomEvent("ORIENTATION_CHANGED", {
+            detail: { isPortrait: window.innerHeight > window.innerWidth },
+          }),
+        );
+      }
+
+      window.addEventListener("load", () => {
+        resetLoader();
+        setAppHeight();
+
+        // Block loader clicks from reaching the game canvas behind it
+        const stopEvent = (e) => {
+          e.preventDefault();
+          e.stopPropagation();
+          e.stopImmediatePropagation();
+        };
+        ["click", "pointerdown", "touchstart"].forEach((ev) => {
+          document
+            .getElementById("loader-overlay")
+            ?.addEventListener(ev, stopEvent, { passive: false });
+        });
+      });
+
+      // NOTE: We intentionally do NOT call resetLoader on vite:beforeUpdate.
+      // The PixiJS app is now a module-level singleton that survives HMR
+      // component remounts, so we never want to show the loader on a hot save.
+
+      // Show the loader straight away instead of waiting for window "load",
+      // which only fires after the game's own scripts have downloaded.
+      setAppHeight();
+      loadLoaderGif();
+
+      window.addEventListener("orientationchange", onResize);
+      window.addEventListener("resize", onResize);
+      window.visualViewport?.addEventListener("resize", onResize);
+    </script>
+  </body>
+</html>

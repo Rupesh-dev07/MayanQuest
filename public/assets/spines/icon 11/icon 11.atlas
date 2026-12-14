@@ -1,0 +1,17 @@
+icon 11.webp
+size:1258,780
+filter:Linear,Linear
+11 face
+bounds:970,10,211,250
+offsets:0,0,211,251
+11 flame
+bounds:714,2,258,254
+rotate:90
+Back Glow
+bounds:2,49,729,710
+offsets:9,55,742,771
+rotate:90
+Circle glow_01
+bounds:714,262,516,542
+offsets:25,30,566,603
+rotate:90

@@ -1,0 +1,35 @@
+import { useState, useEffect } from "react";
+
+/**
+ * useOrientation
+ * Reactive hook — returns { width, height, isLandscape, isPortrait }
+ * Updates on resize AND orientationchange (covers mobile rotation perfectly).
+ */
+export function useOrientation() {
+  // Initialise directly — no useCallback needed for a simple getter
+  const [state, setState] = useState(() => {
+    const w = window.innerWidth;
+    const h = window.innerHeight;
+    return { width: w, height: h, isLandscape: w > h, isPortrait: h >= w };
+  });
+
+  useEffect(() => {
+    const handler = () => {
+      const w = window.innerWidth;
+      const h = window.innerHeight;
+      setState({ width: w, height: h, isLandscape: w > h, isPortrait: h >= w });
+    };
+
+    window.addEventListener("resize", handler);
+    window.addEventListener("orientationchange", handler);
+    document.addEventListener("ORIENTATION_CHANGED", handler);
+
+    return () => {
+      window.removeEventListener("resize", handler);
+      window.removeEventListener("orientationchange", handler);
+      document.removeEventListener("ORIENTATION_CHANGED", handler);
+    };
+  }, []);
+
+  return state;
+}

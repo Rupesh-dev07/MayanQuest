@@ -1,0 +1,17 @@
+icon 4.webp
+size:1258,776
+filter:Linear,Linear
+4 face
+bounds:974,10,246,246
+offsets:3,0,249,247
+4 frame
+bounds:714,2,258,254
+offsets:1,1,260,256
+Back Glow
+bounds:2,45,729,710
+offsets:9,55,742,771
+rotate:90
+Circle glow_01
+bounds:714,258,516,542
+offsets:25,30,566,603
+rotate:90
