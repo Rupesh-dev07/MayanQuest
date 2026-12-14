@@ -46,6 +46,9 @@ jobs:
         env:
           # runtime asset base for assetUrl() and index.html's %VITE_ASSET_BASE%
           VITE_ASSET_BASE: ${{ env.PAGES_BASE }}
+          # spins come from the built-in mock server (src/services/mockServer.js):
+          # the demo plays without a launch token or a game backend
+          VITE_MOCK_SERVER: "true"
         # --base overrides vite.config's "/S0005/" for Pages
         run: npx vite build --base="${{ env.PAGES_BASE }}/"
 

@@ -3,12 +3,15 @@ import { axiosError } from "./errorHandler";
 import { isSessionExpiredReply, showSessionExpired } from "../sessionExpired";
 
 import axios from "axios";
+import { USE_MOCK, mockAdapter } from "./mockServer";
 
 const axiosInstance = axios.create({
   baseURL: import.meta.env.VITE_BASE_URL,
   headers: {
     "Content-Type": "application/json",
   },
+  // the demo (GitHub Pages) and token-less dev: replies come from mockServer.js
+  ...(USE_MOCK ? { adapter: mockAdapter } : {}),
 });
 
 // Add a request interceptor

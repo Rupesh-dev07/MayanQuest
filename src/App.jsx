@@ -5,6 +5,7 @@ import GameCanvas from "./components/GameCanvas.jsx";
 import { TOKEN } from "./utils/session.js";
 import { startGame } from "./getData/gameStart.js";
 import { showSessionExpired } from "./sessionExpired.js";
+import { USE_MOCK } from "./services/mockServer.js";
 import { watchConnection } from "./connectionLost.js";
 
 export default function App() {
@@ -13,7 +14,7 @@ export default function App() {
   // internet lost: the No Connection alert until it is back (QA #57)
   useEffect(() => watchConnection(), []);
   useEffect(() => {
-    if (!TOKEN) {
+    if (!TOKEN && !USE_MOCK) {
       console.error(
         "Session token missing: open the game with ?token=<token> in the URL.",
       );
